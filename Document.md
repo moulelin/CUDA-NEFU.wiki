@@ -44,5 +44,55 @@ Prerequisites of this presentation (can be learned during this presentation):
 
 
 2. The structure of Memory consists of Grid => Block = > Thread
-   
+All threads started by a **kernel** are called a grid. Threads on the same grid share the same global memory space. The grid is the first thread structure. **Hierarchy**, and the grid can be divided into many thread blocks (block), a thread block contains many threads, which is the second level. The two-layer organization structure of threads is shown in the figure below. **Both grid and block are variables defined as `dim3` type**, `dim3` can be regarded as a structure variable containing three unsigned integer (x, y, z) 
+
     ![](pics/structure.png) 
+
+
+## Basic grammar
+
+First, we add necessary library and define main function
+
+```
+#include <stdio.h>
+
+.....
+
+int main(void)
+{
+    hello_from_gpu<<<1, 1>>>();
+    cudaDeviceSynchronize();
+    return 0;
+}
+```
+
+So, we have a frame and we need define a kernal function as following:
+
+```
+
+__global__ void hello_from_gpu()
+{
+    printf("Hello World from the GPU!\n");
+}
+
+```
+
+Combine those parts, the whole code should be as following:
+
+```
+#include <stdio.h>
+
+__global__ void hello_from_gpu()
+{
+    printf("Hello World from the GPU!\n");
+}
+
+int main(void)
+{
+    hello_from_gpu<<<1, 1>>>();
+    cudaDeviceSynchronize();
+    return 0;
+}
+
+```
+
