@@ -21,5 +21,5 @@
     
     - [3. Github example](https://github.com/pytorch/extension-cpp)
   
-        ![](pics/github.png)
+        ![](pics/github1.png)
 
