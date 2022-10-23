@@ -66,7 +66,7 @@ int main(void)
 }
 ```
 
-So, we have a frame and we need define a kernal function as following:
+Then, we have a frame and we define a kernal function as following:
 
 ```
 
@@ -95,4 +95,32 @@ int main(void)
 }
 
 ```
+
+Now, we can try advance version:
+
+
+```
+
+#include <stdio.h>
+
+__global__ void hello_from_gpu()
+{
+    const int bid = blockIdx.x;
+    const int tid = threadIdx.x;
+    printf("Hello World from block %d and thread %d!\n", bid, tid);
+}
+
+int main(void)
+{
+    hello_from_gpu<<<2, 4>>>();
+    cudaDeviceSynchronize();
+    return 0;
+}
+
+```
+
+Block index and thread indexs will be outputed in the sereen
+
+Note: `** cudaDeviceSynchronize() **` is to synchronize the data from device to host
+
 
