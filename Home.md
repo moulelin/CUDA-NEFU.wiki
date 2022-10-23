@@ -1,4 +1,4 @@
-<img src="/pics/logo.png" width="950px">
+<img src="/pics/logo.jpg" width="950px">
 
 Welcome to the CUDA-NEFU wiki!
 ### Contents
