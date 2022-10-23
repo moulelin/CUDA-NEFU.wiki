@@ -2,6 +2,20 @@
 
 --------------------------------------------------------------------------------
 # Tutorial
+A major version number corresponds to a major GPU architecture and is also named after a famous scientist. See the following table.
+
+| Major compute capability  | architecture name |   release year  |
+|:------------|:---------------|:--------------|
+| `X=1` | Tesla | 2006 |
+| `X=2` | Fermi | 2010 |
+| `X=3` | Kepler | 2012 |
+| `X=5` | Maxwell | 2014 |
+| `X=6` | Pascal | 2016 |
+| `X=7` | Volta | 2017 |
+| `X.Y=7.5` | Turing | 2018 |
+| `X=8` | Ampere | 2020 |
+
+-----
 
 ## NVIDIA capability
 
