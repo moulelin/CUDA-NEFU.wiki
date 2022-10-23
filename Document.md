@@ -1,22 +1,11 @@
 <img src="pics/logo.png" width="950px">
 
 --------------------------------------------------------------------------------
-## Tutorial
+# Tutorial
 
-### NVIDIA capability
-| Major compute capability  | architecture name |   release year  |
-|:------------|:---------------|:--------------|
-| `X=1` | Tesla | 2006 |
-| `X=2` | Fermi | 2010 |
-| `X=3` | Kepler | 2012 |
-| `X=5` | Maxwell | 2014 |
-| `X=6` | Pascal | 2016 |
-| `X=7` | Volta | 2017 |
-| `X.Y=7.5` | Turing | 2018 |
-| `X=8` | Ampere | 2020 |
-------------
+## NVIDIA capability
 
-### 
+The following table lists the major metrics regarding performance for a few selected GPUs.
 
 | GPU  | compute capability |  memory capacity  |  memory bandwidth  |  double-precision peak FLOPs | single-precision peak FLOPs |
 |:------------|:---------------|:--------------|:-----------------|:------------|:------------------|
@@ -27,3 +16,16 @@
 -----------
 
 We notice that the double precision performance of a GeForce GPU is only 1/32 of its single-precision performance.
+
+--------
+
+Prerequisites of this presentation (can be learned during this presentation): 
+
+- Basic CUDA  grammar
+- Basic CUDA programming in C++
+- Basic knowledge in using Linux systems
+
+## Basic grammars
+
+
+
