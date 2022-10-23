@@ -23,3 +23,18 @@
   
         ![](pics/github1.png)
 
+- More flexible struture(control each threads)
+
+    - [Involution](https://github.com/d-li14/involution)
+    
+        ![](pics/involution.png)
+
+        - Pytorch
+        - CUDA
+- Novel ideas
+  
+  - No matter what's structure but a novel idea and method
+  
+  - More easier acceptance
+
+
