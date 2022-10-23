@@ -9,12 +9,10 @@
 ## Why we need it?
 
 - Implement sophisticated or new <u>**operator** </u> that doesn't provide by Pytorch API
-
 <img src="pics/1.png" width="950px">
-
-    - [1. Pytorch source](https://pytorch.org/cppdocs/api/namespace_at.html#namespace-at)
+    - [Pytorch source](https://pytorch.org/cppdocs/api/namespace_at.html#namespace-at)
          
-         - <img src="pics/name.png" width="950px">
+         <img src="pics/name.png" width="950px">
 <!--     
     - [2. Pytorch C++ API](https://pytorch.org/cppdocs/)
         <img src="pics/C.png" width="950px">
