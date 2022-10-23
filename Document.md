@@ -25,7 +25,24 @@ Prerequisites of this presentation (can be learned during this presentation):
 - Basic CUDA programming in C++
 - Basic knowledge in using Linux systems
 
-## Basic grammars
+## Basic concepts
+
+1. The GPU and the CPU are connected together through the PCIe bus to work together. The location of the CPU is called the `host`, and the location of the GPU is called the `device`.
+
+    ![](pics/CToG.png)  
+  The **execution procedure** of a typical CUDA program is as follows:
+   
+   - **Allocate host memory** and initialize data
+  
+    - Allocate device memory and copy data from **host to device**
+  
+    - Call the `**CUDA kernel function**` to complete the specified operation on the device
+
+    - Copy the operation result on the device to the host
+
+    - **Free memory** allocated on device and host.
 
 
-
+2. The structure of Memory consists of Grid => Block = > Thread
+   
+    ![](pics/structure.png) 
