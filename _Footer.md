@@ -1,0 +1,1 @@
+All rights reserved; those responsible for unauthorized reproduction will be prosecuted
