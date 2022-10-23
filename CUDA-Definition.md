@@ -9,10 +9,10 @@
 ## Why we need it?
 
 - Implement sophisticated or new <u>**operator** </u> that doesn't provide by Pytorch API
-  ![](/pics/1.png)
+  ![](pics/1.png)
 
     - [Pytorch source](https://pytorch.org/cppdocs/api/namespace_at.html#namespace-at)
-         ![](/pics/name.png)
+         ![](pics/name.png)
          <!-- <img src="pics/name.png" width="950px"> -->
 <!--     
     - [2. Pytorch C++ API](https://pytorch.org/cppdocs/)
