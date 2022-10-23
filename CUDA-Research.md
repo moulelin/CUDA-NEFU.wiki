@@ -7,6 +7,20 @@ A struture that doesn't need a huge paramenters and with a felxible receptive fi
 
   ![](pics/diagram.png)
 
-  - Pytorch API combinations cannot run efficiently
+> - Shift adjacent feature
+> 
+> - 1x1 Conv mix the channels feature
+> 
+> - xor operation reduces the computational consumption
 
-  - 
+
+
+### Why ?
+
+  - Pytorch API combinations cannot implement efficiently
+  
+  - Backpropagation
+
+
+
+  
