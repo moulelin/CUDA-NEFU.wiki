@@ -664,4 +664,4 @@ std::vector<at::Tensor> shift_cuda_backward(
 
 ```
 
-> A bit hard to explain this part.  You need to start from scratch
+> It's a little hard to explain this part.  You need to start from **scratch**
