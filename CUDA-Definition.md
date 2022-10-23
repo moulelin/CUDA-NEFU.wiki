@@ -10,8 +10,8 @@
 
 - Implement sophisticated or new <u>**operator** </u> that doesn't provide by Pytorch API
   ![](pics/1.png)
-
-`The following soruces you can refer:`
+    
+    The `resources` you can refer:
 
     - [1. Pytorch source](https://pytorch.org/cppdocs/api/namespace_at.html#namespace-at)
         
