@@ -9,7 +9,7 @@ A struture that doesn't need a huge paramenters and with a felxible receptive fi
 
 > - Shift adjacent feature
 > 
-> - 1x1 Conv mix the channels feature
+> - 1x1 Conv mixes the channels feature
 > 
 > - xor operation reduces the computational consumption
 
