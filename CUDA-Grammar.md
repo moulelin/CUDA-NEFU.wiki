@@ -50,7 +50,7 @@ Prerequisites of this presentation (can be learned during this presentation):
   
     - Allocate device memory and copy data from **host to device**
   
-    - Call the `**CUDA kernel function**` to complete the specified operation on the device
+    - Call the `CUDA kernel function` to complete the specified operation on the device
 
     - Copy the operation result on the device to the host
 
@@ -135,6 +135,6 @@ int main(void)
 
 Block index and thread indexs will be outputed in the sereen
 
-Note: `** cudaDeviceSynchronize() **` is to synchronize the data from device to host
+Note: `cudaDeviceSynchronize()` is to synchronize the data from device to host
 
 

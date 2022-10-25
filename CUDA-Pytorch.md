@@ -6,15 +6,15 @@
 
 In the section, the combination of CUDA/C++ with Pytorch will be introduced as following:
 
-- Define the `**CPP**` file to declare functions in CUDA
+- Define the `CPP` file to declare functions in CUDA
 
-- Define the `**CUDA**` for the logical of your idea
+- Define the `CUDA` for the logical of your idea
   
 - Insert your operator into Pytorch
 
 
-Usually, we should have a folder named your `**operator**` and a folder names `cuda` inside. In the folder `**cuda**`, the `**cpp**`  description file is made for declaring **cuda function** and **cuda**
-file, ending with `**.cu**`, defines for implementation of your operator.
+Usually, we should have a folder named your `operator` and a folder names `cuda` inside. In the folder `cuda`, the `cpp`  description file is made for declaring **cuda function** and **cuda**
+file, ending with `.cu`, defines for implementation of your operator.
 
 Now, we should have following sturture (Example in my project):
 
@@ -51,7 +51,7 @@ setup(
     })
 ```
 
-`**switch_kernel.cpp**` and `**switch_kernel.cu**` should be placed as its path (both of them are compulsory for `**CUDAExtension**`)
+`switch_kernel.cpp` and `switch_kernel.cu` should be placed as its path (both of them are compulsory for `CUDAExtension`)
 
 
 Now, the cpp declaration file are defined as following:
@@ -107,7 +107,7 @@ PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
 
 ```
 
-`**at**` is a extension library provided by [Pytorch](https://pytorch.org/cppdocs/api/namespace_at.html#namespace-at) and thereby `**#include <torch/torch.h>**` is included.
+`**at**` is a extension library provided by [Pytorch](https://pytorch.org/cppdocs/api/namespace_at.html#namespace-at) and thereby `#include <torch/torch.h>` is included.
 
 Just like C++, this is a function declaration file (.cpp). We need a specific implementation file (.cu)
 
