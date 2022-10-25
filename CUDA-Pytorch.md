@@ -56,6 +56,7 @@ setup(
 ```
 python $path$/setup.py install
 ```
+
 `switch_kernel.cpp` and `switch_kernel.cu` should be placed as its path (both of them are compulsory for `CUDAExtension`)
 
 
