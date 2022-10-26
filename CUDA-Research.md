@@ -1,7 +1,7 @@
 <img src="pics/logo.png" width="950px">
 --------------------------------------------------------------------------------
 
-## ShiftCNN
+## Switch-GCN
 
 A struture that doesn't need a huge paramenters and with a felxible receptive field.
 
